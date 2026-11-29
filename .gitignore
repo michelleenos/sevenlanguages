@@ -1,5 +1,11 @@
 .DS_Store
 .bsp/
 .scala-build/
+
 *.beam
 erl_crash.dump
+
+.lsp/*
+.clj-kondo/*
+.calva/*
+.nrepl-port
