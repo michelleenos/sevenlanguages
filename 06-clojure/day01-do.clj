@@ -1,5 +1,3 @@
-(ns day01)
-
 (defn big [st n] (> (count st) n))
 
 (big "blahblah" 5)
