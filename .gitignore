@@ -9,3 +9,6 @@ erl_crash.dump
 .clj-kondo/*
 .calva/*
 .nrepl-port
+
+*.o
+*.hi
